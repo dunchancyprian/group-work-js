@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile 2</title>
+    <link rel="stylesheet" href="profile2.css">
+</head>
+
+<body>
+
+<h1>My Profile</h1>
+
+<h2>Name</h2>
+<p>Dunchani Cyprian Maula</p>
+
+<h2>Biography</h2>
+<p id="bio">
+Dunchani Cyprian is a student from Mara studying BSc with Education. He enjoys learning ICT at the University of Dar es Salaam.
+</p>
+<button onclick="toggleBio()">Read More / Less</button>
+
+<h2>Skills</h2>
+<ul>
+    <li class="skill-item">Programming
+        <ul class="skill-details hidden">
+            <li>HTML</li>
+            <li>Java</li>
+        </ul>
+    </li>
+</ul>
+
+<h2>Education</h2>
+<button onclick="sortTable()">Sort by Year</button>
+
+<table id="eduTable">
+    <tr>
+        <th>Level</th>
+        <th>School</th>
+        <th>Year</th>
+    </tr>
+    <tr>
+        <td>Primary</td>
+        <td>Kagera</td>
+        <td>2017</td>
+    </tr>
+    <tr>
+        <td>Secondary</td>
+        <td>Mara</td>
+        <td>2021</td>
+    </tr>
+</table>
+
+<h2>Hobbies</h2>
+<p id="hobbyText" class="short">
+I like watching movies, playing games and exploring new technology.
+</p>
+<button onclick="toggleHobby()">Read More</button>
+
+<h2>Images</h2>
+<img src="imageFolder/dunchani.jpg" width="200" onclick="openImage(this)">
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox" onclick="closeImage()">
+    <img id="lightboxImg">
+</div>
+
+<h2>Links</h2>
+<a href="https://youtube.com" target="_blank">YouTube</a>
+
+<!-- Scroll to top -->
+<button id="topBtn" onclick="scrollToTop()">Top</button>
+
+<!-- Dark mode -->
+<button onclick="toggleMode()">Dark / Light Mode</button>
+
+<script src="js/profile2.js" defer></script>
+
+</body>
+</html>

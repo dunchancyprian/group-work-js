@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Page</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+
+<body>
+
+<h1>Contact Information</h1>
+
+<p>Email: chriskasongi@gmail.com</p>
+<p>Phone: 0784352788</p>
+<p>Address: UDSM main campus, Dar es Salaam, Tanzania</p>
+
+<br>
+
+<!-- CONTACT FORM -->
+<form id="contactForm">
+
+    <!-- NAME -->
+    <label>Name:</label><br>
+    <input type="text" id="name">
+    <div id="nameError" class="error"></div>
+
+    <br>
+
+    <!-- EMAIL -->
+    <label>Email:</label><br>
+    <input type="text" id="email">
+    <div id="emailError" class="error"></div>
+
+    <br>
+
+    <!-- MESSAGE -->
+    <label>Message:</label><br>
+    <textarea id="message"></textarea>
+    <div id="messageError" class="error"></div>
+
+    <br>
+
+    <!-- GENDER -->
+    <label>Gender:</label><br>
+    <input type="radio" name="gender"> Male
+    <input type="radio" name="gender"> Female
+
+    <br><br>
+
+    <!-- INTERESTS -->
+    <label>Interests:</label><br>
+    <input type="checkbox"> Programming
+    <input type="checkbox"> Eating
+
+    <br><br>
+
+    <!-- BUTTONS -->
+    <input type="submit" value="Send">
+    <input type="reset">
+
+</form>
+
+<!-- JAVASCRIPT FILE -->
+<script src="js/contact.js" defer></script>
+
+</body>
+</html>

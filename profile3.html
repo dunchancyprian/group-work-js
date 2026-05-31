@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>personal information</title>
+    <link rel="stylesheet" href="profile3.css">
+</head>
+
+<body>
+
+<h1>My Profile</h1>
+
+<h2>Name</h2>
+<p>amos daniel magaiwa</p>
+
+<h2>Biography</h2>
+<p id="bio">
+amos daniel is a student from mpanda studying a BSC with education. he is enjoying to learn ICT from university of dar es salaam.
+</p>
+<button onclick="toggleBio()">Read More</button>
+
+<h2>Skills</h2>
+<ul>
+    <li class="skill-item">Programming
+        <ul class="skill-details hidden">
+            <li>C</li>
+            <li>Python</li>
+        </ul>
+    </li>
+</ul>
+
+<h2>Education</h2>
+<button onclick="sortTable()">Sort</button>
+
+<table id="eduTable">
+<tr><th>Level</th><th>School</th><th>Year</th></tr>
+<tr><td>Primary</td><td>Mbezi</td><td>2017</td></tr>
+</table>
+
+<h2>Hobbies</h2>
+<p id="hobbyText" class="short">
+I like teaching and helping students learn.
+</p>
+<button onclick="toggleHobby()">Read More</button>
+
+<h2>Images</h2>
+<img src="imageFolder/amos.jpg" width="400" onclick="openImage(this)">
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox" onclick="closeImage()">
+    <img id="lightboxImg">
+</div>
+
+<h2>Links</h2>
+<a href="https://youtube.com">YouTube</a>
+
+<button id="topBtn" onclick="scrollToTop()">Top</button>
+<button onclick="toggleMode()">Dark/Light</button>
+
+<script src="js/profile3.js" defer></script>
+
+</body>
+</html>

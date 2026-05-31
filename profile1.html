@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal Information</title>
+    <link rel="stylesheet" href="profile1.css">
+</head>
+
+<body>
+
+<h1>My Profile</h1>
+
+<!-- NAME -->
+<h2>Name</h2>
+<p>Chris Emmanuel Kasongi</p>
+
+<!-- BIOGRAPHY -->
+<h2>Biography</h2>
+<p>
+    Chris Kasongi is a student from Tanzania studying a BSc with Education.
+    He is enjoying learning ICT at the University of Dar es Salaam.
+</p>
+
+<!-- SKILLS (JS TOGGLE ENABLED) -->
+<h2>Skills</h2>
+<ul>
+    <li class="skill-item">
+        Programming
+        <ul class="skill-details">
+            <li>HTML</li>
+            <li>Java</li>
+        </ul>
+    </li>
+</ul>
+
+<!-- EDUCATION (TABLE SORT ENABLED) -->
+<h2>Education</h2>
+
+<button onclick="sortTable()">Sort by Year</button>
+
+<table border="1">
+    <tr>
+        <th>Level</th>
+        <th>School</th>
+        <th>Year</th>
+    </tr>
+    <tr>
+        <td>Primary</td>
+        <td>Mandela</td>
+        <td>2017</td>
+    </tr>
+</table>
+
+<!-- HOBBIES (TOGGLE ENABLED) -->
+<h2>Hobbies</h2>
+
+<p id="hobbyText">
+    I like watching football and playing games with friends.
+</p>
+
+<button onclick="toggleHobbies()">Read More / Less</button>
+
+<!-- IMAGE (LIGHTBOX ENABLED) -->
+<h2>Images</h2>
+
+<img src="imageFolder/chris.jpg" width="200" class="profile-img">
+
+<!-- DARK MODE -->
+<br><br>
+<button onclick="toggleDarkMode()">Dark Mode</button>
+
+<!-- SCROLL TO TOP -->
+<button id="scrollTopBtn" onclick="scrollToTop()">Top</button>
+
+<!-- LINKS -->
+<h2>Links</h2>
+<a href="https://youtube.com" target="_blank">YouTube</a>
+
+<!-- LIGHTBOX CONTAINER (AUTO CREATED BY JS BUT SAFE TO INCLUDE) -->
+<div class="lightbox"></div>
+
+<!-- JS FILE -->
+<script src="js/profile1.js" defer></script>
+
+</body>
+</html>
